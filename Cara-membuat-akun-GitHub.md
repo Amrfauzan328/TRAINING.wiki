@@ -32,3 +32,5 @@
 
 **10**.Selesai.
 
+![gambar](https://1.bp.blogspot.com/-T0FeeEQ1Umc/X6ggZlNMJ-I/AAAAAAAAA4I/SxDQp_T1IysuAUYmcGaicy7UjC60nkOPgCLcBGAsYHQ/w679-h282/Screenshot_2.png)
+
