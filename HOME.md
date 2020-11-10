@@ -1,2 +1,2 @@
 # Welcome to my Page! 
-lets explore more about my page!
+Hello world! my name is Amr Fauzan, lets explore more about my page!
