@@ -1,5 +1,7 @@
 # Membuat akun GitHub
 
+Halo nama saya Amr Fauzan, kali ini saya akan Menunjukkan cara membuat akun GitHUB langsung saja ke tutorialnya.
+ 
 **1**.Langkah pertama,masuk ke link https://github.com/ ,isilah username,email,dan password untuk membuat akun github anda.Setelah itu anda klik "Sign up for github". 
 ![gambar](https://1.bp.blogspot.com/-KTFrkEH4eLY/X6gbd9PuZdI/AAAAAAAAA20/wZceW0YRmlc8Yku5ve_weC4BeeSC294-QCLcBGAsYHQ/w787-h475/create%2Bakun.png)
 
