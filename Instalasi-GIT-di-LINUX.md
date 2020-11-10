@@ -5,6 +5,7 @@ disini saya memakai Linux Debian 9.7. langsung saja kita mulai caranya.
 
 Pertama kita mencek repostori kita terlebih dahulu.
 kalian bisa menggunakan Command/Perintah seperti ini `$ nano /etc/apt/sources.list` :
+
 ![gambar](https://1.bp.blogspot.com/-kRcbnEWZhds/X6qabPtI79I/AAAAAAAAA4c/c0CQoWnN2owr3znnhhwg5y7GwwFvkX39gCLcBGAsYHQ/w650-h315/cek%2Brepo.png)
 
 nah kalau kalian belum memiliki Repostori lokal, kalian bisa mencari nya di berbagai web.
