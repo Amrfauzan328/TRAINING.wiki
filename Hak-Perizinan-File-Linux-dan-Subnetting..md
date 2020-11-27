@@ -1,4 +1,4 @@
-# Cara Konfigurasi Permission file di Linux
+# Cara Konfigurasi Permission file di Linux dan Subnetting.
 
 
 
@@ -83,3 +83,24 @@ Sekarang folder Marketing
 ![gambar](https://1.bp.blogspot.com/-vmkbLAL1zfo/X7Pd3eWFlLI/AAAAAAAAA80/30liJFrPOSQgrnSDcbN3Y3z0YuSrnKxkACLcBGAsYHQ/w524-h386/denied%2Bdi%2Bother.png)
 
 ada tulisan permission denied. karna other user tidak diberikan untuk mengeksekusi file.
+
+
+
+
+# Subnetting
+
+IP Address = 172.128.10.1/25
+
+Rumus = 2 ^ (32 - 25 ) = 2^7 =128
+
+Network = 172.128.10.0
+
+Broadcast = 172.128.10.127
+
+IP Host Minimal = 172.128.10.1
+
+IP Host Maximal = 172.128.10.126
+
+Range IP = 172.128.10.0 - 172.128.10.127
+
+Subnetmask = 255.255.255.(256 - 128 ) = 255.255.255.128
