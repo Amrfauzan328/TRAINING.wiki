@@ -19,6 +19,7 @@ karena saya sudah menginstallnya maka tampilannya seperti ini, kalau belum terin
 
 
 nah, sekarang kita sudah menginstall git nya, kalian bisa menggunakan command `$ git --version` untuk mengetahui git versi berapa yang kalian pakai.
+
 ![gambar](https://1.bp.blogspot.com/-ZJAcfbVZOHU/X6qabLhOwHI/AAAAAAAAA4Y/4aTOd0H-eI8HPRBXBZAAttqtxqH0_W0rwCLcBGAsYHQ/w673-h81/udah.png)
 
 ## yap, sekian pada kali ini kurang lebihnya mohon maaf, terima kasih.
