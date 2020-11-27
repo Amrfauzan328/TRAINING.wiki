@@ -31,6 +31,7 @@ Seperti salah satu contoh disini
  
 
 Nah, kalau sudah menggabungkan semuanya, kita akan melihat apa yang berubah dengan cara mengetikkan perinta `$  cat  /etc/group` :
+
 ![gambar](https://1.bp.blogspot.com/-S2CfBnu4xZs/X6gQgF6FcSI/AAAAAAAAA2M/z0-HCnRlvsMR3UDClOv7NvSpe0PxEUmWwCLcBGAsYHQ/w400-h190/penggabungan.png)
  
 Nah, sekarang semuanya sudah tersatukan dengan total 10.
